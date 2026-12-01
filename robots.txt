@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://codesage-nfsu.vercel.app/sitemap.xml
+Host: codingclub-nfsu.tech
+Sitemap: https://codingclub-nfsu.tech/sitemap.xml
